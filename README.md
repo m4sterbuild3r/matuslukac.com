@@ -7,7 +7,7 @@ Built using:
 
 ## Todos
 
-- [] Add web based CV
+- [x] Add web based CV
 - [] Add Sharing image
 - [] Add posts - thoughts page
 - [] Add my own project section
