@@ -4,6 +4,7 @@
 	"assets": {
 		"directory": "./dist"
 	},
+	"previews": {},
 	"routes": [
 		{ "pattern": "matuslukac.com", "custom_domain": true },
 	]

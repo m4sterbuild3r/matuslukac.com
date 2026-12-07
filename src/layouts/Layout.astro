@@ -1,5 +1,15 @@
 ---
 import '../styles/global.css';
+
+interface Props {
+	title?: string;
+	description?: string;
+}
+
+const {
+	title = 'Matus Lukac | Marketing Engineer, Web & GTM',
+	description = 'Marketing Engineer, Web & GTM, tech enthusiast, builder. Welcome to my personal website.',
+} = Astro.props;
 ---
 
 <!doctype html>
@@ -9,16 +19,16 @@ import '../styles/global.css';
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
 		<meta property="og:type" content="website">
-		<meta property="og:title" content="Matus Lukac">
-		<meta property="og:description" content="Marketing Web Dev and tech enthusiast based in Lisbon.">
+		<meta property="og:title" content={title}>
+		<meta property="og:description" content="Marketing Engineer, Web & GTM, tech enthusiast, builder based in Lisbon.">
 		<meta property="og:image" content="/assets/favicon.svg">
-		<meta property="og:url" content="https://matuslukac.com">
+		<meta property="og:url" content={new URL(Astro.url.pathname, 'https://matuslukac.com').href}>
 		<meta property="og:site_name" content="Matus Lukac">
 		<meta property="og:locale" content="en_US">
-		<meta name="description" content="Web developer, tech enthusiast, builder. Welcome to my personal website 🤗.">
+		<meta name="description" content={description}>
 		<meta name="twitter:site" content="@matus_lukac">
 		<meta name="twitter:creator" content="@matus_lukac">
-		<title>Matus Lukac</title>
+		<title>{title}</title>
 	</head>
 	<body>
 		<slot />
